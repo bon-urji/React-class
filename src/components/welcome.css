@@ -1,0 +1,52 @@
+/* FULL PAGE CENTER */
+.welcome-container {
+  height:100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #6b73ff, #000dff);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  animation: bgGradient 6s ease infinite;
+}
+
+/* MAIN TITLE */
+.welcome-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(90deg, #ff4d6d, #ffec61);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+  animation: floatText 3s ease-in-out infinite;
+}
+
+/* SUBTITLE */
+.welcome-subtitle {
+  font-size: 18px;
+  opacity: 0.85;
+  animation: fadeIn 3s ease forwards;
+}
+
+/* FLOATING ANIMATION FOR TITLE */
+@keyframes floatText {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+/* FADE IN SUBTITLE */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 0.85; }
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgGradient {
+  0% { background: linear-gradient(135deg, #6b73ff, #000dff); }
+  50% { background: linear-gradient(135deg, #ff4d6d, #ffec61); }
+  100% { background: linear-gradient(135deg, #6b73ff, #000dff); }
+}
